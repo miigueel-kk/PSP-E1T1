@@ -227,7 +227,6 @@ namespace IdazkaritzaApp.Formularioak
             lblProgresua.Text = $"{ekintzaTestua}... 0%";
             lblProgresua.Visible = true;
 
-            // Ariketa 8-an bezala 200ms-ro eguneratu: 25 pauso * 200ms = 5000ms (5 segundo)
             int pausoa = 4;
             for (int portzentaia = pausoa; portzentaia <= 100; portzentaia += pausoa)
             {
